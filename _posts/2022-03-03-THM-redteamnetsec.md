@@ -136,7 +136,7 @@ Answer : Y2F0IC9ldGMvcGFzc3dkCg==
 
 ### The base32 encoding of a particular string is NZRWC5BAFVWCAOBQHAYAU===. What is the original string?
 
-Using Cyberchef or base64 -d in comman line :
+Using Cyberchef or base64 -d in command line :
 
 ![CyberChef](/images/thm/redteamnetsec/redteamnetsec_3.png)
 _CyberChef_
